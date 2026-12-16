@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-220320-4F8B-DistinctPrimeFactorLiminfEqualsLengthPlusPrimeCount",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7a30abd05f7a7891628e70b0495266d48480154fc83d7706cc9aa30700070443",
+      "source": {
+        "revision": "6cd4e48fe2513b97b6beec5ff1ab6d21d9aab376",
+        "path": "README.md",
+        "sha256": "57e6a723546028ebdb70531924019079c3fb542d864ad20f00f5a8166ff575a2",
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Printed p. 430, the parenthetical immediately after equation (2), “perhaps the sign of equality always holds in (2)”.",
+        "prior_credit": "Erdős and Selfridge posed the printed claim in 1967. Tao identified the repeated small-prime contributions. The pinned DeepMind formal disproof gives a lower bound of 36 at block length 26, where the proposed upper bound is 35. This also refutes the parenthetical suggestion of equality.\n\n埃尔德什与塞尔弗里奇于 1967 年提出取等的可能。Tao 指出小素数可在多项中重复贡献。固定版本的 DeepMind 形式化否证给出块长为 26 时的下界 36，超过原刊上界 35，也否定了取等。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Does equality hold in the original bound for every positive integer $k$?\n\n$$\\liminf_{n\\to\\infty}\\sum_{i=0}^{k-1}\\omega(n+i) = k+\\pi(k).$$",
+          "title": "The Erdős–Selfridge equality suggestion for the prime-factor lower limit (Erdős Problem 890)",
+          "value": "Fixes the exact equality suggested in the paper and records how repeated contributions from small primes obstruct it."
+        },
+        "zh": {
+          "statement": "原刊上界是否对每个正整数 $k$ 都取等？\n\n$$\\liminf_{n\\to\\infty}\\sum_{i=0}^{k-1}\\omega(n+i) = k+\\pi(k).$$",
+          "title": "埃尔德什与塞尔弗里奇关于素因子数之和下极限的取等猜想（Erdős 第 890 题）",
+          "value": "固定原刊括注中的精确取等命题，并刻画小素数的重复贡献怎样否定它。"
+        }
+      }
+    }
+  }
 }
